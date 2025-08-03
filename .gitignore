@@ -1,0 +1,19 @@
+# Data
+data/raw/
+data/processed/
+
+# Environment
+.venv/
+env/
+venv/
+__pycache__/
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*.tmp
